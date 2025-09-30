@@ -1,0 +1,44 @@
+{
+  "term": "Spring",
+  "year": "2007",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Health and Medicine",
+      "Physical Education and Recreation"
+    ]
+  ],
+  "legacy_uid": "d27af858-aa23-1ab3-4d33-d2fd7a8d157e",
+  "instructors": {
+    "content": [
+      "426c48d9-7e87-828d-fa4e-f537dcda9352"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "def04250-0e57-6559-b4d6-b2a05e74bde5",
+    "website": "pe-740-fencing-spring-2007"
+  },
+  "course_title": "Fencing",
+  "hide_download": true,
+  "course_description": "This course is intended to provide students with the fundamentals of fencing, including footwork, bladework, bouting and refereeing. It will allow students to develop the ability to analyze a fencing bout, and promotes creativity in applying acquired skills in a fencing bout.\n",
+  "department_numbers": [
+    "PE"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "PE.740",
+  "course_image_thumbnail": {
+    "content": "045af96e-89ab-ebb3-b080-3db7c7ce37eb",
+    "website": "pe-740-fencing-spring-2007"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Demonstration Videos"
+  ],
+  "site_uid": "e7e38bd3-dbdb-4a67-9da1-1c00851cf272",
+  "site_short_id": "pe.740-spring-2007",
+  "site_url_path": "courses/pe-740-fencing-spring-2007",
+  "title": "Course Metadata"
+}
