@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section provides videos of basic fencing movements.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Video
@@ -37,7 +35,7 @@ Individual
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/step_forward-220k_512kb.mp4))
+({{% resource_link "cf2da26c-8640-4ea1-b91e-18fe100dfcbe" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -50,7 +48,7 @@ Group 1
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/step_forward_group-220k_512kb.mp4))
+({{% resource_link "c79d5ef1-f0cb-4a8d-91e1-edf7491adcc3" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -63,7 +61,7 @@ Group 2
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/step_forward_group_2-220k_512kb.mp4))
+({{% resource_link "184fbc5c-bd30-4d41-a9b2-46b0774337c0" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -82,7 +80,7 @@ Group 1
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/three_steps_forward_group-220k_512kb.mp4))
+({{% resource_link "8f964cbf-206b-4d1a-a493-eeabfc1d6c2d" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -95,7 +93,7 @@ Group 2
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/tiny_steps_forward-220k_512kb.mp4))
+({{% resource_link "5792d956-d588-4772-be94-28961df5126c" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -114,7 +112,7 @@ Individual
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/step_back-220k_512kb.mp4))
+({{% resource_link "0b69f2a6-70a4-4d29-bace-69dc8088004b" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -127,7 +125,7 @@ Group
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/step_back_group-220k_512kb.mp4))
+({{% resource_link "7385bce5-af96-47d6-9494-e19115a0aff4" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -146,7 +144,7 @@ Group 1
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/two_steps_back_group-220k_512kb.mp4))
+({{% resource_link "05508422-5dad-47f3-a3eb-5f9e4605e881" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -159,7 +157,7 @@ Group 2
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/tiny_steps_back_group-220k_512kb.mp4))
+({{% resource_link "26a6af6f-c855-4d3f-9e83-9e3e960df760" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -178,7 +176,7 @@ Individual
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/jump_forward_jump_back-220k_512kb.mp4))
+({{% resource_link "3a0448eb-cf21-40ba-9e45-19a667776b0a" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -191,7 +189,7 @@ Group 1
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/jump_forward_jump_back_group-220k_512kb.mp4))
+({{% resource_link "34a15e6d-b1f6-49ba-9ad2-f2565ec89ab9" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -204,7 +202,7 @@ Group 2
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/jump_forward_jump_back_group_2-220k_512kb.mp4))
+({{% resource_link "5bd72466-1c61-4bc4-9265-11a636b0c59f" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -223,7 +221,7 @@ Group
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/advance_lunge_group-220k_512kb.mp4))
+({{% resource_link "ffc05713-0f6f-49d9-af96-f13e82c83677" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -242,7 +240,7 @@ Individual
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/jumpe_lunge-220k_512kb.mp4))
+({{% resource_link "7e73415f-08f3-449c-9617-101b8a7c085f" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -255,7 +253,7 @@ Group
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/jump_lunge_group-220k_512kb.mp4))
+({{% resource_link "732ac60d-197e-4680-8d18-72f7d9c22768" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -274,7 +272,7 @@ Group
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/group_footwork_with_jarek_2-220k_512kb.mp4))
+({{% resource_link "4112ca73-e0ba-40ad-a066-9d1e80c98dce" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -293,7 +291,7 @@ Group
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/group_footwork_with_equipment-220k_512kb.mp4))
+({{% resource_link "5d53d837-61d7-462d-a914-44f3e4c8a74d" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -312,7 +310,7 @@ In pairs
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/simple_thrusts_group-220k_512kb.mp4))
+({{% resource_link "465804f9-8bdf-458b-8772-7924d18fb756" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -331,7 +329,7 @@ In pairs
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/simple_thrust_with_advance-220k_512kb.mp4))
+({{% resource_link "df70af71-fd20-49f7-834c-c462d8d54b99" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -350,7 +348,7 @@ In pairs
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/lunge-220k_512kb.mp4))
+({{% resource_link "e59684f0-629d-499e-923c-eb0eb65f3dfd" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -369,7 +367,7 @@ In pairs
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/advance_lunge-220k_512kb.mp4))
+({{% resource_link "4f9a3471-9053-499e-966f-499144840c47" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -388,7 +386,7 @@ In pairs
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/jump_lunge-220k_512kb.mp4))
+({{% resource_link "6d30da83-0b66-4851-aae5-d58240ea8055" "MP4" %}})
 
 
 {{< tdclose >}}
@@ -407,7 +405,7 @@ In pairs
 {{< tdopen >}}
 
 
-([MP4](http://www.archive.org/download/MITPE.740S06/parry_4_repost-220k_512kb.mp4))
+({{% resource_link "6436d443-079c-483f-a407-72a3c77ce119" "MP4" %}})
 
 
 {{< tdclose >}}
